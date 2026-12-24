@@ -1,7 +1,7 @@
 {
   "configVersion": "2.0.0",
   "id": "beatsaverplusplus",
-  "version": "0.2.4",
+  "version": "0.3.1",
   "additionalData": {
     "url": "https://github.com/bsq-ports/BeatSaverPlusPlus"
   },
@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "paper2_scotland2": {
-      "versionRange": "^4.8.1",
+      "versionRange": "^4.9.0",
       "qmod": "required"
     },
     "web-utils": {
@@ -44,7 +44,7 @@
       "qmod": "required"
     },
     "beatsaber-hook": {
-      "versionRange": "^10.0.0",
+      "versionRange": "^10.1.0",
       "qmod": "required"
     }
   },
